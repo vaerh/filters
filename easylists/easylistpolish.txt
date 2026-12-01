@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: zT6HZPspg5+KQWsOYvdMOg
-! Version: 202611300722
+! Checksum: BL3i27Pu1vVkeKBjezTbgA
+! Version: 202612011516
 ! Title: EasyList Polish
-! Last modified: 30 Nov 2026 07:22 UTC
+! Last modified: 01 Dec 2026 15:16 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -2708,6 +2708,7 @@ buzz.give5.pl##a[href="https://give5.pl/u/cMq5V"]
 buzz.give5.pl##a[href="https://give5.pl/u/k0Ay7"]
 buzz.give5.pl##a[href="https://give5.pl/u/pJzM4"]
 buzz.give5.pl##a[href="https://give5.pl/u/rpJ9I"]
+pultusk24.pl##a[href="https://glazbud.com/"]
 gpd24.pl##a[href="https://gpd24.pl"]
 gazetatrybunalska.info##a[href="https://graffiti24.pl/"]
 fresh-market.pl##a[href="https://greensolutions.eu/"]
