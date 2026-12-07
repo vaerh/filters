@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612060645
+! Version: 202612070715
 ! Title: EasyPrivacy
-! Last modified: 06 Dec 2026 06:45 UTC
+! Last modified: 07 Dec 2026 07:15 UTC
 ! Expires: 4 days (update frequency)
-! Commit: b21717d22f9e72d35280abc6de2508f39b08e346
+! Commit: c0d043104774b0ee4e332ce5d81763f531bcbfaf
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7555,6 +7555,7 @@ omni.soundestlink.com$image
 ||drydrum.com^
 ||dryerwasher.com^
 ||dualping.com^
+||duckshelf.com^
 ||duetcode.com^
 ||dusthorses.com^
 ||dustydime.com^
@@ -7569,6 +7570,7 @@ omni.soundestlink.com$image
 ||earthyfarm.com^
 ||eastcapelots.com^
 ||eastpalms.com^
+||eaststanders.com^
 ||easysecurity.net^
 ||easysyncnews.com^
 ||eatablesquare.com^
@@ -7586,11 +7588,13 @@ omni.soundestlink.com$image
 ||effulgenttempest.com^
 ||eggexperts.com^
 ||eggrecipe.com^
+||eightcolor.com^
 ||eightgreens.com^
 ||eighthlayer.net^
 ||elasticchange.com^
 ||elderlytown.com^
 ||elegantboulevard.com^
+||elitealb.com^
 ||elusivebreeze.com^
 ||elusivecascade.com^
 ||embellishedmeadow.com^
@@ -13593,6 +13597,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||terabox.fun/api/getsyscfg?*web_share_ads_adsterra_config
 ||terrific.live/shopify-analytics-sdk.min.js
 ||test.takedwn.ws^
+||tgalileo.com/collect
 ||th.bing.com/th/*&riu=$image,third-party
 ||the-group.net/aether/
 ||themesltd.com/online-users-counter/$third-party
