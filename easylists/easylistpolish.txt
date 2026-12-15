@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: ic6e6A9NvBJUUhT3DXAL3Q
-! Version: 202612141321
+! Checksum: dSJR24vqAEo6RiwOhPc4IA
+! Version: 202612151902
 ! Title: EasyList Polish
-! Last modified: 14 Dec 2026 13:21 UTC
+! Last modified: 15 Dec 2026 19:02 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -3322,6 +3322,7 @@ pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/glazurnik-1777447368.jpg
 pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/gloria-1760622117.jpg"]
 pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/grosik-1760622400.jpg"]
 pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/xga-cechowa-1777448316.jpg"]
+pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/xga-grand-transform-auto-1783420067.jpg"]
 pzl24.pl##img[src="https://static2.pzl24.pl/data/boards/xga-unilink-1777448885.jpg"]
 konstrukcjeinzynierskie.pl##img[src="https://www.konstrukcjeinzynierskie.pl/images/banners/zwcad_2024.jpg"]
 nowytydzien.pl##img[src="https://www.nowytydzien.pl/wp-content/uploads/2025/12/07-nowy-tydzien-700x300-png.jpg"]
