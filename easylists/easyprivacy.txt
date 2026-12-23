@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612220601
+! Version: 202612230515
 ! Title: EasyPrivacy
-! Last modified: 22 Dec 2026 06:01 UTC
+! Last modified: 23 Dec 2026 05:15 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 1ace9a57c449b1bf8bba3531b0abac91b861978c
+! Commit: db23b08d24953c77f0cbbf293191328388bb2931
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -1230,6 +1230,7 @@
 /gtm/gtm-
 /gtm4wp-$script
 /gtmDataLayer.js
+/gtmetrics/*
 /gtmTracking.js
 /gv-analytics/riveted.js
 /h.gif?
@@ -6977,9 +6978,12 @@ omni.soundestlink.com$image
 ||attractionbanana.com^
 ||attractivecap.com^
 ||audioarctic.com^
+||autoanew.com^
 ||autoappearancetraining.com^
+||autoeffort.com^
 ||automaticside.com^
 ||automaticturkey.com^
+||autoowns.com^
 ||availablerest.com^
 ||avalonalbum.com^
 ||averageactivity.com^
@@ -7335,6 +7339,7 @@ omni.soundestlink.com$image
 ||codingunlocked.com^
 ||coffeefire.net^
 ||coffeesidehustle.com^
+||cohesivemind.com^
 ||coldbalance.com^
 ||coldcallpro.com^
 ||coldcrucible.com^
@@ -7567,6 +7572,7 @@ omni.soundestlink.com$image
 ||dodgebugs.com^
 ||doeeyeddear.com^
 ||dogcollarfavourbluff.com^
+||doghunter.net^
 ||dollarbouquet.com^
 ||dollardelta.com^
 ||dollarpuzzle.com^
@@ -7793,6 +7799,7 @@ omni.soundestlink.com$image
 ||fivesidedsquare.com^
 ||fixedfold.com^
 ||fjordsand.com^
+||flagsflyforever.com^
 ||flakyfeast.com^
 ||flameuncle.com^
 ||flashtexting.com^
@@ -10659,7 +10666,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||ngacm.com^$third-party
 ||ngastatic.com^$third-party
 ||nsaudience.pl^$third-party
-||refericon.pl^$third-party
 ||rejestr.org^$third-party
 ||sare25.com^$third-party
 ||stat.4u.pl^$third-party
@@ -11342,6 +11348,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||assets.apollo.io/micro/website-tracker/
 ||assets.hearstapps.com/commerce/release/affiliate-bundle.
 ||assets.jimstatic.com/at.js
+||assets.mailerlite.com/jsonp/*/track-view
 ||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.minutemediacdn.com/mm-cwv-tracker/
 ||assets.moneymade.io/js/fp.min.js
@@ -11900,6 +11907,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||dealerfire.com/analytics/
 ||debales.ai/api/analytic/
 ||debales.ai/ingest/
+||delivery.consentmanager.net/delivery/consent.php?id=$image
 ||delivra.com/tracking/$third-party
 ||dell.com/TAG/tag.aspx?$third-party
 ||delvenetworks.com/player/plugins/analytics/
@@ -15454,6 +15462,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ! Polish
 ||analytics.ceneo.pl^
 ||analytics.greensender.pl^$third-party
+||app.refericon.pl/api/campaigns/*/event
+||app.refericon.pl/api/campaigns/*/visit
 ||ar1.aza.io^
 ||ave-caesar-mas.modivo.io^
 ||cafenews.pl/mpl/static/static.js?
@@ -15999,6 +16009,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||analytics.ticketmaster.
 ||analytics.tomato.gg^
 ||analytics.tradedoubler.com^
+||analytics.twitter.com^
 ||analytics.vedantu.com^
 ||analytics.vgtimes.com^
 ||analytics.vinovo.si^
@@ -17108,6 +17119,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||metrics.syf.com^
 ||metrics.ted.com^
 ||metrics.th.gl^
+||metrics.tresorit.com^
 ||metrics.vinted.lt^
 ||metricsishare.rediff.com^
 ||metro.co.uk/base/rta/
@@ -18178,6 +18190,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||web.snapchat.com/web-analytics-v2/web/events
 ||web.whatsapp.com/wam
 ||webapi.3cx.com^
+||webapi.tresorit.com/v1/weblogformdata/
 ||webbff.eu.4game.com/api/exporter/events
 ||webd-assets.cdn4dd.com/s.js$domain=doordash.com
 ||weblog.flyasiana.com^
@@ -18706,7 +18719,7 @@ bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
 ||static.chartbeat.com/js/chartbeat.js$redirect=chartbeat.js,script
 ||static.chartbeat.com/js/chartbeat_mab.js$redirect=chartbeat.js,script
 ! Admiral
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 tweaktown.com##+js(acis, decodeURI, QS02)
 danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift|\|pubads|blocker/)
 iphoneincanada.ca##+js(acs, document.createElement, __apNoHold)
