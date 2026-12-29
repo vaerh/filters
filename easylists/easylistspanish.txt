@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: NfHoc4Ab+HuZKSrvukgWrQ
-! Version: 202612280532
+! Checksum: nYJBnNJ5oHOhM9DxPMYC/Q
+! Version: 202612290632
 ! Title: EasyList Spanish
-! Last modified: 28 Dec 2026 05:32 UTC
+! Last modified: 29 Dec 2026 06:32 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -309,7 +309,6 @@ hitfm.es#@#.publi
 !
 ||0-02.net^
 ||adzonestatic.com^
-||embi-media.com^
 ||getadjacent.com^
 ||ic7.co^
 ||palibzh.tech^
@@ -319,6 +318,7 @@ hitfm.es#@#.publi
 !
 ||brand.ad^$third-party
 ||butlercdn.com^$third-party
+||embi-media.com^$third-party
 ||equamarketing.com^$third-party
 ||evolutionadv.it^$third-party
 ||googledfp.com^$third-party
